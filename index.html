@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarun Karmakar — Senior TPM, Enterprise AI &amp; Product Delivery</title>
+<meta name="description" content="Senior Technical Program Manager, Enterprise AI and Product Delivery. 18+ years across Retail, BFSI and Telecom. GenAI at scale, retail transformation, platform engineering — measured results.">
+<meta name="theme-color" content="#191810">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tarun Karmakar — Senior TPM, Enterprise AI &amp; Product Delivery">
+<meta property="og:description" content="I run large, interdependent programmes from discovery to release and stay with them until the benefit shows up in the numbers.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23191810'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23f85a3e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* ---------- tokens ---------- */
+:root{
+  --ink:#191810;
+  --ink-2:#211e14;
+  --paper:#f4ecd7;
+  --cream:#f4ecd7;
+  --muted:rgba(244,236,215,.66);
+  --faint:rgba(244,236,215,.45);
+  --line:rgba(244,236,215,.12);
+  --line-2:rgba(244,236,215,.24);
+  --coral:#f85a3e;
+  --coral-deep:#e8482c;
+  --amber:#f2a03d;
+  --sand:#e3c878;
+  --clay:#c97b5a;
+  --stone:#93876e;
+  --mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  --sans:'Space Grotesk',-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.26,1,.48,1);
+  --ease-in:cubic-bezier(.32,.48,.6,1);
+}
+/* paper (flipped) sections re-derive the neutrals */
+.paper{--cream:#191810;--muted:rgba(25,24,16,.68);--faint:rgba(25,24,16,.48);--line:rgba(25,24,16,.14);--line-2:rgba(25,24,16,.28);background:var(--paper);color:#191810}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--ink);color:var(--cream);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+::selection{background:var(--coral);color:var(--ink)}
+img,svg{display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--coral);color:var(--ink);padding:10px 18px;border-radius:999px;font:500 13px var(--mono);transition:top .2s var(--ease)}
+.skip:focus{top:14px}
+
+.mono{font-family:var(--mono)}
+.wrap{width:min(1280px,100% - clamp(32px,7vw,112px));margin-inline:auto}
+
+/* scroll progress */
+#prog{position:fixed;top:0;left:0;right:0;height:2px;background:var(--coral);transform-origin:0 50%;transform:scaleX(0);z-index:90;pointer-events:none}
+
+/* ---------- pill nav ---------- */
+.nav-outer{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:80;max-width:calc(100vw - 20px);overflow-x:auto;scrollbar-width:none}
+.nav-outer::-webkit-scrollbar{display:none}
+.nav{display:flex;align-items:center;gap:2px;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(25,24,16,.85);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);width:max-content}
+.nav .brand{display:flex;align-items:center;gap:9px;padding:8px 16px 8px 12px;font:600 13.5px var(--sans);letter-spacing:.01em;white-space:nowrap}
+.nav .brand i{width:9px;height:9px;border-radius:50%;background:var(--coral);flex:none}
+.nav a.nlink{font:500 11.5px/1 var(--mono);letter-spacing:.09em;text-transform:uppercase;padding:11px 13px;border-radius:999px;color:var(--muted);white-space:nowrap;transition:color .2s var(--ease),background .2s var(--ease)}
+.nav a.nlink:hover{color:var(--cream)}
+.nav a.nlink.active{background:var(--coral);color:var(--ink)}
+.nav .avail{display:flex;align-items:center;gap:7px;padding:11px 14px;font:500 11px var(--mono);letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+.nav .avail i{width:7px;height:7px;border-radius:50%;background:var(--coral);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(248,90,62,.55)}55%{box-shadow:0 0 0 7px rgba(248,90,62,0)}}
+
+/* ---------- reveals ---------- */
+.js .reveal{opacity:0;transform:translateY(18px)}
+.js .reveal.in{opacity:1;transform:none;transition:opacity .55s var(--ease-in),transform .55s var(--ease-in)}
+.js .reveal.in .bar-fill{transform:scaleX(1)}
+.bar-fill{transform-origin:0 50%;transition:transform 1s var(--ease-in) .15s}
+.js .bar-fill{transform:scaleX(0)}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.25fr .85fr;gap:clamp(32px,5vw,80px);align-items:center;padding-top:120px;padding-bottom:64px}
+.status{display:flex;align-items:center;gap:10px;font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:26px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--coral);animation:pulse 2.4s infinite}
+.status b{color:var(--muted);font-weight:500}
+.hero h1{font:700 clamp(56px,8.2vw,116px)/0.95 var(--sans);letter-spacing:-.03em;text-wrap:balance}
+.hero .role{font:500 clamp(19px,2vw,25px)/1.35 var(--sans);color:var(--cream);margin-top:22px;max-width:22em}
+.hero .now{font:500 14px var(--mono);color:var(--coral);margin-top:14px;letter-spacing:.02em}
+.hero .intro{color:var(--muted);margin-top:20px;max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chip{font:500 11px var(--mono);letter-spacing:.07em;text-transform:uppercase;padding:8px 13px;border:1px solid var(--line-2);border-radius:999px;color:var(--muted);white-space:nowrap}
+.chip i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c,var(--coral));margin-right:8px;vertical-align:1px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 14.5px var(--sans);padding:15px 26px;border-radius:999px;border:1px solid transparent;transition:background .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--coral);color:var(--ink)}
+.btn.primary:hover{background:var(--coral-deep)}
+.btn.ghost{border-color:var(--line-2);color:var(--cream)}
+.btn.ghost:hover{border-color:var(--cream)}
+.btn svg{transition:transform .2s var(--ease)}
+.btn:hover svg{transform:translate(2px,-2px)}
+
+.proof{border:1px solid var(--line);border-radius:22px;padding:clamp(22px,2.6vw,34px);background:var(--ink-2);display:flex;flex-direction:column;gap:22px}
+.proof .phead{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);display:flex;justify-content:space-between;gap:12px}
+.proof .phead b{color:var(--coral);font-weight:500}
+.pnum{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;padding-top:18px;border-top:1px solid var(--line)}
+.pnum:first-of-type{border-top:0;padding-top:0}
+.pnum .v{font:600 clamp(34px,3.4vw,48px)/1 var(--sans);letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pnum .v em{font-style:normal;color:var(--coral)}
+.pnum .l{font:400 12.5px/1.5 var(--mono);color:var(--muted)}
+.pfoot{font:400 11.5px/1.6 var(--mono);color:var(--faint);border-top:1px solid var(--line);padding-top:16px}
+
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:16px 0;position:relative}
+.marquee .track{display:flex;gap:0;width:max-content;animation:mq 46s linear infinite}
+.marquee span{font:500 12px var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--faint);white-space:nowrap;padding-right:18px}
+.marquee span b{color:var(--coral);font-weight:500;padding-right:18px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+.sec{padding-block:clamp(72px,9vw,128px)}
+.shead{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,44px);align-items:start;margin-bottom:clamp(36px,5vw,64px)}
+.snum{font:500 12px var(--mono);letter-spacing:.12em;color:var(--coral);border:1px solid var(--line-2);border-radius:999px;padding:9px 13px;white-space:nowrap;margin-top:8px}
+.shead .kick{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-bottom:12px}
+.shead h2{font:600 clamp(32px,4.4vw,56px)/1.05 var(--sans);letter-spacing:-.025em;text-wrap:balance;max-width:16em}
+.shead .lede{color:var(--muted);max-width:62ch;margin-top:16px}
+.sec.alt .shead{grid-template-columns:1fr auto}
+.sec.alt .snum{order:2}
+.sec.alt .shead>div{text-align:right}
+.sec.alt .shead h2{margin-left:auto}
+.sec.alt .shead .lede{margin-left:auto}
+
+/* status tags */
+.tag{display:inline-block;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:6px;vertical-align:2px;margin-left:9px;white-space:nowrap}
+.tag.r{color:var(--coral);border:1px solid var(--coral)}
+.tag.t{color:var(--sand);border:1px dashed var(--sand)}
+.tag.g{color:var(--faint);border:1px dashed var(--faint)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:22px}
+.legend .li{font:400 12px var(--mono);color:var(--muted);display:flex;align-items:baseline;gap:8px}
+.legend .li b{font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.legend .li .b.r{color:var(--coral);border:1px solid var(--coral);border-radius:6px;padding:2px 7px}
+.legend .li .b.t{color:var(--sand);border:1px dashed var(--sand);border-radius:6px;padding:2px 7px}
+.legend .li .b.g{color:var(--faint);border:1px dashed var(--faint);border-radius:6px;padding:2px 7px}
+
+/* impact grid */
+.igrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px)}
+.panel{border:1px solid var(--line);border-radius:20px;padding:clamp(22px,2.6vw,32px);background:var(--ink-2)}
+.ptitle{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:8px}
+.pnote{font:400 12px var(--mono);color:var(--faint);margin-bottom:22px}
+.bignum{font:600 clamp(56px,6vw,84px)/1 var(--sans);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.bignum small{font:500 20px var(--sans);color:var(--muted);letter-spacing:0}
+.bignote{color:var(--muted);font-size:15px;margin-top:10px;max-width:34ch}
+.submetrics{margin-top:26px;border-top:1px solid var(--line);display:flex;flex-direction:column}
+.sub{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.sub:last-child{border-bottom:0}
+.sub .sl{font:400 12.5px var(--mono);color:var(--muted)}
+.sub .sv{font:600 16px var(--sans);white-space:nowrap;font-variant-numeric:tabular-nums}
+.sub .sv .tag{margin-left:7px}
+
+/* before/after bars */
+.ba{display:flex;flex-direction:column;gap:26px;margin-top:6px}
+.ba-row .ba-head{display:flex;justify-content:space-between;gap:12px;font:400 12.5px var(--mono);color:var(--muted);margin-bottom:9px}
+.ba-row .ba-head b{font-weight:500}
+.ba-row .ba-delta{color:var(--coral);white-space:nowrap}
+.bars{display:grid;gap:6px}
+.bar{position:relative;height:26px;border-radius:7px;background:rgba(244,236,215,.07);overflow:hidden}
+.bar .bar-fill{position:absolute;inset:0 auto 0 0;border-radius:7px}
+.bar.before .bar-fill{background:var(--stone)}
+.bar.after .bar-fill{background:var(--coral)}
+.bar .bv{position:absolute;right:10px;top:50%;transform:translateY(-50%);font:600 12px var(--mono);color:var(--cream);mix-blend-mode:normal;z-index:2;text-shadow:0 1px 3px rgba(0,0,0,.45);font-variant-numeric:tabular-nums}
+.ba-labels{display:flex;justify-content:space-between;font:400 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+
+/* metric cards */
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,26px);margin-top:clamp(24px,3vw,40px)}
+.mcard{border-top:2px solid var(--mc,var(--coral));padding-top:18px}
+.mcard .mv{font:600 clamp(34px,3.2vw,46px)/1 var(--sans);letter-spacing:-.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mcard .ml{font:400 12.5px/1.55 var(--mono);color:var(--muted);margin-top:10px}
+.mcard .ms{font:400 11px var(--mono);color:var(--faint);margin-top:10px}
+
+/* scale strip */
+.scale{display:grid;grid-template-columns:repeat(5,1fr);margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.scale .sc{padding:24px 22px 0 0;border-right:1px solid var(--line)}
+.scale .sc:last-child{border-right:0}
+.scale .sv2{font:600 clamp(19px,1.8vw,24px)/1.25 var(--sans);letter-spacing:-.01em}
+.scale .sl2{font:400 11.5px var(--mono);color:var(--faint);margin-top:8px;letter-spacing:.04em}
+
+/* view-as-table toggles */
+.toggle-row{display:flex;justify-content:flex-end;margin-top:18px}
+.tgl{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:9px 15px;transition:color .2s var(--ease),border-color .2s var(--ease)}
+.tgl:hover{color:var(--cream);border-color:var(--cream)}
+.tgl[aria-expanded="true"]{color:var(--coral);border-color:var(--coral)}
+.data-table{width:100%;border-collapse:collapse;margin-top:18px;font:400 13.5px var(--sans)}
+.data-table caption{text-align:left;font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);padding-bottom:12px}
+.data-table th{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line-2)}
+.data-table td{padding:10px 14px 10px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.data-table td:first-child{color:var(--cream)}
+[hidden]{display:none!important}
+
+/* ---------- programmes ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(28px,3vw,40px)}
+.fbtn{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:10px 16px;border:1px solid var(--line-2);border-radius:999px;color:var(--muted);transition:all .2s var(--ease)}
+.fbtn:hover{color:var(--cream);border-color:var(--cream)}
+.fbtn[aria-pressed="true"]{background:var(--coral);border-color:var(--coral);color:var(--ink)}
+.fcount{font:400 11.5px var(--mono);color:var(--faint);margin-left:auto;align-self:center}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px)}
+.pcard{border-top:1px solid var(--line-2);padding-top:22px;display:flex;flex-direction:column;gap:14px;transition:opacity .3s var(--ease)}
+.pcard.off{display:none}
+.ptheme{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--c,var(--coral))}
+.pcard h3{font:600 clamp(21px,2vw,26px)/1.25 var(--sans);letter-spacing:-.015em}
+.pdesc{color:var(--muted);font-size:15.5px}
+.prole{color:var(--muted);font-size:15.5px}
+.prole b{color:var(--cream);font-weight:600}
+.pcard ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.pcard ul li{padding-left:20px;position:relative;color:var(--muted);font-size:15px}
+.pcard ul li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:2px;background:var(--c,var(--coral))}
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.mchip{font:500 11px var(--mono);color:var(--cream);border:1px solid var(--line-2);border-radius:8px;padding:7px 10px;font-variant-numeric:tabular-nums}
+.mchip .tag{margin-left:6px}
+
+/* ---------- case studies (paper) ---------- */
+.cs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);padding-block:clamp(36px,5vw,60px);border-top:1px solid var(--line)}
+.cs:first-of-type{border-top:0;padding-top:0}
+.cs-head{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:14px 22px}
+.cs-no{font:500 12px var(--mono);letter-spacing:.14em;color:var(--coral)}
+.cs-title{font:600 clamp(26px,3vw,40px)/1.1 var(--sans);letter-spacing:-.02em;text-wrap:balance;flex-basis:100%}
+.cs-sub{color:var(--muted);max-width:60ch;font-size:16px}
+.cs-col{display:flex;flex-direction:column;gap:24px}
+.cs-h{font:500 10.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--coral);margin-bottom:8px}
+.cs-col p{color:var(--muted);font-size:15.5px}
+.cs-col ol{list-style:none;counter-reset:d;display:flex;flex-direction:column;gap:12px}
+.cs-col ol li{counter-increment:d;position:relative;padding-left:38px;color:var(--muted);font-size:15.5px}
+.cs-col ol li::before{content:counter(d,decimal-leading-zero);position:absolute;left:0;top:2px;font:500 11px var(--mono);color:var(--coral)}
+.cs-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.cs-col ul li{padding-left:20px;position:relative;color:var(--muted);font-size:15px}
+.cs-col ul li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:2px;background:var(--coral)}
+.paper .mchip{border-color:var(--line-2);color:#191810}
+.paper .tag.r{color:var(--coral-deep);border-color:var(--coral-deep)}
+.paper .tag.t{color:#8a6b1f;border-color:#8a6b1f}
+.paper .tag.g{color:var(--faint);border-color:var(--faint)}
+
+/* written product case studies */
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.4vw,32px)}
+.witem{border-top:1px solid var(--line);padding-top:16px}
+.witem .wn{font:500 13px var(--mono);color:var(--coral);letter-spacing:.1em}
+.witem h4{font:600 17px/1.3 var(--sans);margin-top:10px;letter-spacing:-.01em}
+.witem p{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.55}
+
+/* ---------- decisions ---------- */
+.dgrid{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(28px,5vw,72px)}
+.ditem{border-top:1px solid var(--line);padding-block:26px}
+.ditem h3{font:600 clamp(19px,1.8vw,23px)/1.3 var(--sans);letter-spacing:-.015em;max-width:20em}
+.dl{margin-top:16px;display:flex;flex-direction:column;gap:12px}
+.dl .dr{display:grid;grid-template-columns:88px 1fr;gap:14px}
+.dl dt{font:500 10.5px var(--mono);letter-spacing:.14em;color:var(--coral);padding-top:3px}
+.dl dd{color:var(--muted);font-size:15px}
+
+/* ---------- leadership ---------- */
+.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px) clamp(28px,5vw,72px)}
+.lgroup{border-top:1px solid var(--line-2);padding-top:20px}
+.lgroup h3{font:600 clamp(19px,1.9vw,23px)/1.3 var(--sans);letter-spacing:-.015em;margin-bottom:16px}
+.lgroup ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.lgroup li{padding-left:22px;position:relative;color:var(--muted);font-size:15px}
+.lgroup li::before{content:"";position:absolute;left:0;top:.62em;width:11px;height:2px;background:var(--coral)}
+
+/* ---------- career ---------- */
+.tl{position:relative;margin-block:10px 6px}
+.tl-track{position:relative}
+.tl-row{display:grid;grid-template-columns:var(--tl-label,170px) 1fr;gap:18px;align-items:center;padding-block:9px}
+.tl-org{font:500 12.5px var(--mono);color:var(--muted);text-align:right;letter-spacing:.02em}
+.tl-lane{position:relative;height:30px}
+.tl-bar{position:absolute;top:3px;bottom:3px;border-radius:6px;background:var(--c,var(--coral));min-width:12px;transition:filter .2s var(--ease)}
+.tl-bar:hover{filter:brightness(1.15)}
+.tl-val{position:absolute;top:50%;transform:translateY(-50%);left:calc(100% + 10px);font:500 11.5px var(--mono);color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tl-today{position:absolute;top:-12px;bottom:-12px;width:0;border-left:2px dashed var(--coral);z-index:2}
+.tl-today span{position:absolute;top:-24px;right:8px;font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--coral);white-space:nowrap}
+.tl-axis{display:grid;grid-template-columns:var(--tl-label,170px) 1fr;gap:18px}
+.tl-axis .tl-ticks{position:relative;height:22px}
+.tl-ticks span{position:absolute;font:400 10.5px var(--mono);color:var(--faint);transform:translateX(-50%)}
+
+.roles{border-top:1px solid var(--line-2);margin-top:clamp(40px,5vw,64px)}
+.role-row{display:grid;grid-template-columns:210px 1fr;gap:22px;padding-block:22px;border-bottom:1px solid var(--line)}
+.role-when{font:500 12px var(--mono);color:var(--faint);letter-spacing:.03em;padding-top:4px}
+.role-row h4{font:600 18.5px/1.35 var(--sans);letter-spacing:-.01em}
+.role-row h4 span{color:var(--muted);font-weight:500}
+.role-row p{color:var(--muted);font-size:15px;margin-top:8px;max-width:66ch}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);margin-top:clamp(40px,5vw,64px)}
+.dlist .drow{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding-block:11px;border-bottom:1px solid var(--line)}
+.dlist .drow:first-child{border-top:1px solid var(--line-2)}
+.dlist .dk{font-size:15px;color:var(--muted)}
+.dlist .dv{font:600 15px var(--mono);color:var(--cream);white-space:nowrap;font-variant-numeric:tabular-nums}
+.duo h3,.skills h3{font:600 clamp(19px,1.9vw,23px)/1.3 var(--sans);letter-spacing:-.015em;margin-bottom:18px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,3vw,44px);margin-top:clamp(40px,5vw,64px)}
+.skills h3{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:14px}
+.skills p{color:var(--muted);font-size:14.5px;line-height:1.7}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:clamp(36px,4vw,52px)}
+
+/* ---------- people ---------- */
+.people{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
+.person{border-top:1px solid var(--line-2);padding-top:24px}
+.person .pico{width:38px;height:38px;color:var(--coral);margin-bottom:18px}
+.person h3{font:600 clamp(20px,2vw,25px)/1.3 var(--sans);letter-spacing:-.015em;margin-bottom:12px}
+.person p{color:var(--muted);font-size:15.5px;max-width:52ch}
+.person a.more{display:inline-flex;align-items:center;gap:8px;font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--coral);margin-top:18px}
+.person a.more svg{transition:transform .2s var(--ease)}
+.person a.more:hover svg{transform:translate(2px,-2px)}
+
+/* ---------- contact ---------- */
+.contact-sec{padding-bottom:40px}
+.biglinks{border-top:1px solid var(--line-2);margin-top:clamp(28px,4vw,48px)}
+.biglink{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:clamp(20px,3vw,34px);border-bottom:1px solid var(--line);font:600 clamp(22px,4.2vw,54px)/1.1 var(--sans);letter-spacing:-.025em;transition:color .2s var(--ease),padding .25s var(--ease)}
+.biglink small{display:block;font:400 11.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:8px;font-weight:400}
+.biglink .arw{flex:none;font-weight:400;color:var(--coral);transition:transform .25s var(--ease);font-size:.7em}
+.biglink:hover{color:var(--coral)}
+.biglink:hover .arw{transform:translate(6px,-6px)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:baseline;padding-block:34px;font:400 11.5px var(--mono);color:var(--faint);letter-spacing:.04em}
+.foot a{color:var(--muted)}
+.foot a:hover{color:var(--coral)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1020px){
+  .hero{grid-template-columns:1fr;min-height:auto;padding-top:130px}
+  .proof{max-width:560px}
+  .igrid,.pgrid,.cs,.dgrid,.lgrid,.duo,.people{grid-template-columns:1fr}
+  .igrid>*,.pgrid>*,.cs>*,.dgrid>*,.lgrid>*,.duo>*,.people>*,.mgrid>*,.wgrid>*,.skills>*,.scale>*{min-width:0}
+  .mgrid{grid-template-columns:1fr 1fr}
+  .scale{grid-template-columns:repeat(2,1fr);gap:0 24px}
+  .scale .sc{border-right:0;padding-bottom:22px}
+  .skills{grid-template-columns:1fr;gap:28px}
+  .wgrid{grid-template-columns:1fr 1fr}
+  .sec.alt .shead{grid-template-columns:auto 1fr}
+  .sec.alt .snum{order:0}
+  .sec.alt .shead>div{text-align:left}
+  .sec.alt .shead h2,.sec.alt .shead .lede{margin-left:0}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .nav .avail{display:none}
+  .nav a.nlink{padding:11px 10px}
+  .nav .brand{padding:8px 12px 8px 10px;font-size:12.5px}
+  .tl-row,.tl-axis{--tl-label:104px}
+  .tl-org{font-size:10.5px}
+  .tl-val{display:none}
+  .role-row{grid-template-columns:1fr;gap:8px}
+  .role-when{padding-top:0}
+  .mgrid,.wgrid{grid-template-columns:1fr}
+  .scale{grid-template-columns:1fr}
+  .dl .dr{grid-template-columns:72px 1fr}
+  .pnum{grid-template-columns:1fr;gap:4px}
+  .fcount{flex-basis:100%;margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+  .bar-fill{transform:scaleX(1)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog" aria-hidden="true"></div>
+
+<div class="nav-outer">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="#top"><i aria-hidden="true"></i>Tarun Karmakar</a>
+    <a class="nlink" href="#impact">Impact</a>
+    <a class="nlink" href="#programmes">Programmes</a>
+    <a class="nlink" href="#cases">Case studies</a>
+    <a class="nlink" href="#decisions">Decisions</a>
+    <a class="nlink" href="#career">Career</a>
+    <a class="nlink" href="#contact">Contact</a>
+    <span class="avail"><i aria-hidden="true"></i>Open to conversations</span>
+  </nav>
+</div>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero wrap" id="top" aria-label="Introduction">
+  <div>
+    <p class="status reveal"><i aria-hidden="true"></i>Bengaluru, India <b>· Open to conversations</b></p>
+    <h1 class="reveal">Tarun<br>Karmakar</h1>
+    <p class="role reveal">Senior Technical Program Manager, Enterprise AI and Product Delivery</p>
+    <p class="now reveal">Right now: bringing agentic tooling to developers</p>
+    <p class="intro reveal">I run large, interdependent programmes from discovery to release and hypercare, and I stay with them until the benefit shows up in the numbers. Recently that has meant bringing GenAI and agentic tooling into a large engineering organisation, and AI-driven replenishment into retail stores.</p>
+    <div class="chips reveal">
+      <span class="chip"><i style="--c:var(--coral)"></i>AI and GenAI delivery</span>
+      <span class="chip"><i style="--c:var(--amber)"></i>Retail transformation</span>
+      <span class="chip"><i style="--c:var(--sand)"></i>Platform engineering</span>
+      <span class="chip"><i style="--c:var(--clay)"></i>Coaching</span>
+      <span class="chip"><i style="--c:var(--stone)"></i>Former chef</span>
+    </div>
+    <div class="cta reveal">
+      <a class="btn primary" href="#impact">See the impact
+        <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn ghost" href="mailto:tarun.karmakar04@gmail.com">Get in touch
+        <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+  <aside class="proof reveal" aria-label="Headline results">
+    <p class="phead"><span>Proof, realised</span><b>Measured</b></p>
+    <div class="pnum">
+      <span class="v">95<em>%</em></span>
+      <span class="l">developer adoption of the GenAI coding assistant after a three-phase, gated rollout to thousands of developers</span>
+    </div>
+    <div class="pnum">
+      <span class="v">+25<em>%</em></span>
+      <span class="l">pull-request throughput across the engineering organisation running the assistant</span>
+    </div>
+    <div class="pnum">
+      <span class="v">4h<em> → </em>1h</span>
+      <span class="l">average CI job wait after replacing static runners with auto-scaling infrastructure</span>
+    </div>
+    <p class="pfoot">All figures are measured results from the programmes below — methodology and status are labelled on each number.</p>
+  </aside>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>AI for the software lifecycle<b>·</b>Store replenishment<b>·</b>Platform modernisation<b>·</b>Enterprise RAG<b>·</b>ERP &amp; GDPR<b>·</b>Digital go-to-market<b>·</b></span><span>AI for the software lifecycle<b>·</b>Store replenishment<b>·</b>Platform modernisation<b>·</b>Enterprise RAG<b>·</b>ERP &amp; GDPR<b>·</b>Digital go-to-market<b>·</b></span>
+  </div>
+</div>
+
+<!-- ============ 01 IMPACT ============ -->
+<section class="sec" id="impact" aria-labelledby="impact-h">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="snum">01</span>
+      <div>
+        <p class="kick">Impact dashboard</p>
+        <h2 id="impact-h">The value, in numbers</h2>
+        <p class="lede">Outcomes from programmes I led, with the status of every figure stated. Realised numbers are measured; trial numbers come from limited trials before rollout; targets are planned outcomes I do not claim yet.</p>
+        <div class="legend" aria-label="How to read the numbers">
+          <span class="li"><span class="b r">Realised</span> a measured result</span>
+          <span class="li"><span class="b t">Trial</span> from a trial, not full rollout</span>
+          <span class="li"><span class="b g">Target</span> planned, not yet achieved</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="igrid">
+      <article class="panel reveal" aria-label="Developer adoption">
+        <p class="ptitle">Developer adoption</p>
+        <p class="pnote">GenAI coding assistant · three-phase gated rollout</p>
+        <p class="bignum">95<small>%</small><span class="tag r">Realised</span></p>
+        <p class="bignote">of developers adopted the assistant — hosted on-prem, gated on security, privacy and output quality.</p>
+        <div class="submetrics">
+          <div class="sub"><span class="sl">Pull-request throughput</span><span class="sv">+25%<span class="tag r">Realised</span></span></div>
+          <div class="sub"><span class="sl">Time saved per developer per week (quarterly survey)</span><span class="sv">~6 hrs<span class="tag r">Realised</span></span></div>
+          <div class="sub"><span class="sl">Programme reporting time, via AI agents</span><span class="sv">−40%<span class="tag r">Realised</span></span></div>
+          <div class="sub"><span class="sl">Model cost via multi-model routing</span><span class="sv">~30%<span class="tag g">Target</span></span></div>
+        </div>
+      </article>
+
+      <article class="panel reveal" aria-label="Before and after">
+        <p class="ptitle">Before and after</p>
+        <p class="pnote">Grey is the starting point · coral is where the programme took it</p>
+        <div class="ba">
+          <div class="ba-row">
+            <p class="ba-head"><b>CI job wait time</b><span>Platform · 75% shorter</span><span class="ba-delta">4 hrs → 1 hr</span></p>
+            <div class="bars">
+              <div class="bar before"><div class="bar-fill" style="width:100%"></div><span class="bv">4 hrs</span></div>
+              <div class="bar after"><div class="bar-fill" style="width:25%"></div><span class="bv">1 hr</span></div>
+            </div>
+          </div>
+          <div class="ba-row">
+            <p class="ba-head"><b>Application availability</b><span>Enterprise · +8 points</span><span class="ba-delta">90% → 98%</span></p>
+            <div class="bars">
+              <div class="bar before"><div class="bar-fill" style="width:90%"></div><span class="bv">90%</span></div>
+              <div class="bar after"><div class="bar-fill" style="width:98%"></div><span class="bv">98%</span></div>
+            </div>
+          </div>
+          <div class="ba-row">
+            <p class="ba-head"><b>Annual financial penalties</b><span>Enterprise · 75% lower</span><span class="ba-delta">€20M → €5M</span></p>
+            <div class="bars">
+              <div class="bar before"><div class="bar-fill" style="width:100%"></div><span class="bv">€20M</span></div>
+              <div class="bar after"><div class="bar-fill" style="width:25%"></div><span class="bv">€5M</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="toggle-row">
+          <button class="tgl" data-toggle="ba-table" aria-expanded="false" aria-controls="ba-table">View as table</button>
+        </div>
+        <table class="data-table" id="ba-table" hidden>
+          <caption>Before and after, by measure</caption>
+          <thead><tr><th>Measure</th><th>Before</th><th>After</th></tr></thead>
+          <tbody>
+            <tr><td>CI job wait time (platform)</td><td>4 hrs</td><td>1 hr</td></tr>
+            <tr><td>Application availability (enterprise)</td><td>90%</td><td>98%</td></tr>
+            <tr><td>Annual financial penalties (enterprise)</td><td>€20M</td><td>€5M</td></tr>
+          </tbody>
+        </table>
+      </article>
+    </div>
+
+    <div class="mgrid">
+      <article class="mcard reveal" style="--mc:var(--coral)">
+        <p class="mv">−40%</p>
+        <p class="ml">time spent on programme reporting, using AI agents<span class="tag r">Realised</span></p>
+        <p class="ms">Tesco · 2024 to now</p>
+      </article>
+      <article class="mcard reveal" style="--mc:var(--amber)">
+        <p class="mv">+25%</p>
+        <p class="ml">colleague availability for store tasks<span class="tag t">Trial</span></p>
+        <p class="ms">Store trials before rollout</p>
+      </article>
+      <article class="mcard reveal" style="--mc:var(--sand)">
+        <p class="mv">+30%</p>
+        <p class="ml">revenue growth from commercialising AI/ML products, with 20% faster time to market<span class="tag r">Realised</span></p>
+        <p class="ms">Wolters Kluwer · 2021 to 2024</p>
+      </article>
+      <article class="mcard reveal" style="--mc:var(--clay)">
+        <p class="mv">$4M</p>
+        <p class="ml">savings from automating 8+ financial workflows with ML<span class="tag r">Realised</span></p>
+        <p class="ms">TietoEVRY · 2015 to 2021</p>
+      </article>
+    </div>
+
+    <div class="scale reveal" aria-label="Scale at a glance">
+      <div class="sc"><p class="sv2">10 to 25</p><p class="sl2">people in the teams I lead</p></div>
+      <div class="sc"><p class="sv2">3</p><p class="sl2">programmes run in parallel</p></div>
+      <div class="sc"><p class="sv2">Single-digit to tens of £M</p><p class="sl2">portfolio value under my budget ownership</p></div>
+      <div class="sc"><p class="sv2">Thousands</p><p class="sl2">of developers reached by the AI programme</p></div>
+      <div class="sc"><p class="sv2">UK &amp; CEE</p><p class="sl2">store footprint of the retail programme</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 PROGRAMMES ============ -->
+<section class="sec alt" id="programmes" aria-labelledby="prog-h">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="snum">02</span>
+      <div>
+        <p class="kick">Selected programmes</p>
+        <h2 id="prog-h">Six programmes, end to end</h2>
+        <p class="lede">Each one ran across Product, Engineering, Security, Finance and the business. Pick a theme to filter.</p>
+      </div>
+    </div>
+
+    <div class="filters reveal" role="group" aria-label="Filter programmes by theme">
+      <button class="fbtn" data-filter="all" aria-pressed="true">All</button>
+      <button class="fbtn" data-filter="genai" aria-pressed="false">GenAI &amp; agentic</button>
+      <button class="fbtn" data-filter="retail" aria-pressed="false">Retail</button>
+      <button class="fbtn" data-filter="platform" aria-pressed="false">Platform</button>
+      <button class="fbtn" data-filter="dataai" aria-pressed="false">Data &amp; AI</button>
+      <button class="fbtn" data-filter="pmo" aria-pressed="false">Enterprise PMO</button>
+      <button class="fbtn" data-filter="digital" aria-pressed="false">Digital</button>
+      <span class="fcount" id="fcount" aria-live="polite">Showing 6 of 6</span>
+    </div>
+
+    <div class="pgrid">
+      <article class="pcard reveal" data-theme="genai">
+        <p class="ptheme" style="--c:var(--coral)">GenAI and agentic engineering</p>
+        <h3>AI for the software development lifecycle</h3>
+        <p class="pdesc">Rolled out an on-prem GenAI coding assistant to thousands of developers in three gated phases, then added multi-model orchestration, AI pull-request review and agentic tooling.</p>
+        <p class="prole"><b>My role.</b> I own the OKRs, roadmap and executive reporting. I set the guardrails and evaluation criteria for each AI release, forecast and allocate team capacity, and run the vendor and commercial negotiations.</p>
+        <ul>
+          <li>Release gates for security, privacy and output quality</li>
+          <li>An agent harness that routes requests across models to control cost</li>
+          <li>AI agents that automate RAID logs and status reports</li>
+        </ul>
+        <div class="mchips">
+          <span class="mchip">95% adoption<span class="tag r">Realised</span></span>
+          <span class="mchip">+25% PR throughput<span class="tag r">Realised</span></span>
+          <span class="mchip">~6 hrs saved / dev / week<span class="tag r">Realised</span></span>
+          <span class="mchip">−40% reporting time<span class="tag r">Realised</span></span>
+          <span class="mchip">−30% model cost<span class="tag g">Target</span></span>
+        </div>
+      </article>
+
+      <article class="pcard reveal" data-theme="retail">
+        <p class="ptheme" style="--c:var(--amber)">Retail transformation</p>
+        <h3>AI-powered store replenishment</h3>
+        <p class="pdesc">Led a cross-functional team delivering demand-led replenishment for store colleagues: wearable devices, data science optimisers and store operations on one roadmap, with readiness gates from trial to MVP to rollout.</p>
+        <p class="prole"><b>My role.</b> I own the roadmap, dependencies, risks, capacity plan, financials and benefits tracking. I secured senior approval to bring device and trial funding forward by a year.</p>
+        <ul>
+          <li>Hardware and software integration over Wi-Fi, BLE, REST and MDM</li>
+          <li>Technology, Product, UX, Infrastructure, Data Science and Store Operations aligned on one plan</li>
+        </ul>
+        <div class="mchips">
+          <span class="mchip">+10% colleague productivity<span class="tag t">Trial</span></span>
+          <span class="mchip">+25% colleague availability<span class="tag t">Trial</span></span>
+          <span class="mchip">−50% inventory waste<span class="tag g">Target</span></span>
+        </div>
+      </article>
+
+      <article class="pcard reveal" data-theme="platform">
+        <p class="ptheme" style="--c:var(--sand)">Platform engineering</p>
+        <h3>Developer platform modernisation</h3>
+        <p class="pdesc">Moved mission-critical Tier-0 and Tier-1 platforms to OpenShift, replaced static CI runners with auto-scaling ones, and put software supply-chain governance across thousands of repositories.</p>
+        <p class="prole"><b>My role.</b> I own the roadmap, backlog, sprint delivery and capacity plan for the DevOps team, manage the vendors, and agreed with Enterprise Architecture how each platform was validated under production load before cutover.</p>
+        <ul>
+          <li>SBOM and licence compliance taken from proof of concept to MVP on 16K+ repos</li>
+          <li>About 500 pipelines moved to dynamic runners</li>
+        </ul>
+        <div class="mchips">
+          <span class="mchip">Job wait 4 hrs → 1 hr<span class="tag r">Realised</span></span>
+          <span class="mchip">−25% operational overhead<span class="tag r">Realised</span></span>
+          <span class="mchip">99.9% availability held<span class="tag r">Realised</span></span>
+        </div>
+      </article>
+
+      <article class="pcard reveal" data-theme="dataai">
+        <p class="ptheme" style="--c:var(--clay)">Data science and AI</p>
+        <h3>LLM products and an enterprise RAG chatbot</h3>
+        <p class="pdesc">At Wolters Kluwer I took GPT-based and Azure Cognitive Services products from discovery to global deployment, and delivered DevBot, an internal chatbot grounded in company knowledge with retrieval-augmented generation and a vector database.</p>
+        <p class="prole"><b>My role.</b> I led delivery from discovery to global deployment and kept Engineering, UX, Product and Sales aligned. I ran the DevSecOps rollout with Security and Legal.</p>
+        <ul>
+          <li>Automated ETL and Power BI reporting for Finance on Azure Databricks</li>
+          <li>DevSecOps scanning rolled out with Security and Legal</li>
+        </ul>
+        <div class="mchips">
+          <span class="mchip">+20% faster time to market<span class="tag r">Realised</span></span>
+          <span class="mchip">+30% revenue growth<span class="tag r">Realised</span></span>
+          <span class="mchip">−50% reporting cycles<span class="tag r">Realised</span></span>
+        </div>
+      </article>
+
+      <article class="pcard reveal" data-theme="pmo">
+        <p class="ptheme" style="--c:var(--stone)">Enterprise PMO</p>
+        <h3>ERP portfolio, resilience and GDPR</h3>
+        <p class="pdesc">At TietoEVRY I managed an ERP-integrated portfolio across SAP, Oracle and Dynamics 365, led disaster-recovery readiness for 100+ critical applications, and ran GDPR remediation across 150+ solutions.</p>
+        <p class="prole"><b>My role.</b> I was project and programme manager, and Scrum Master on the automation work, partnering with Engineering, Finance, Legal and the business.</p>
+        <ul>
+          <li>8+ financial workflows automated with ML models</li>
+          <li>25+ product launches under one Agile model</li>
+        </ul>
+        <div class="mchips">
+          <span class="mchip">€5M portfolio</span>
+          <span class="mchip">$4M savings<span class="tag r">Realised</span></span>
+          <span class="mchip">Availability 90% → 98%<span class="tag r">Realised</span></span>
+          <span class="mchip">Penalties €20M → €5M<span class="tag r">Realised</span></span>
+        </div>
+      </article>
+
+      <article class="pcard reveal" data-theme="digital">
+        <p class="ptheme" style="--c:#7d7462">Digital product delivery</p>
+        <h3>Digital roadmap and go-to-market at Sears</h3>
+        <p class="pdesc">At Sears Holdings India I worked with Product, Engineering, Sales and Marketing to define the digital product roadmap and deliver it, lining up multi-million-dollar budget allocations with go-to-market readiness.</p>
+        <p class="prole"><b>My role.</b> I worked with Product, Engineering, Sales and Marketing to set the roadmap, and tied budget allocation to launch readiness for each launch.</p>
+        <ul>
+          <li>One roadmap shared by Product, Engineering, Sales and Marketing</li>
+          <li>Launches delivered on time</li>
+        </ul>
+        <div class="mchips">
+          <span class="mchip">Multi-million-dollar budgets</span>
+          <span class="mchip">On-time launches</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 CASE STUDIES (paper) ============ -->
+<section class="sec paper" id="cases" aria-labelledby="cases-h">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="snum">03</span>
+      <div>
+        <p class="kick">Featured case studies</p>
+        <h2 id="cases-h">Three programmes in depth</h2>
+        <p class="lede">Context, what I was accountable for, the decisions I drove, how it was executed, and the outcome. Status labels show which numbers are realised, trial or target.</p>
+      </div>
+    </div>
+
+    <article class="cs reveal" aria-label="Case study 1: Bringing GenAI into the software lifecycle">
+      <div class="cs-head">
+        <span class="cs-no">CASE STUDY 01 · AI AND GENAI</span>
+        <h3 class="cs-title">Bringing GenAI into the software lifecycle</h3>
+        <p class="cs-sub">A large engineering organisation needed AI coding tools it could trust on security, privacy and cost.</p>
+      </div>
+      <div class="cs-col">
+        <div><p class="cs-h">Context</p><p>Roll out a GenAI coding assistant and agentic tooling to thousands of developers without weakening engineering controls.</p></div>
+        <div><p class="cs-h">My accountability</p><p>OKRs, roadmap and executive reporting for a team of about 15. Guardrails and evaluation criteria for every AI release, capacity allocation, and vendor and commercial negotiations.</p></div>
+        <div><p class="cs-h">Execution</p><p>Phased rollout to IntelliJ and VS Code users, then agents, MCP integrations, AI pull-request review, Golden Repos and Skills for non-development teams. AI agents took over RAID logs and status reporting.</p></div>
+      </div>
+      <div class="cs-col">
+        <div><p class="cs-h">Key decisions</p>
+          <ol>
+            <li>Host the assistant on-prem.</li>
+            <li>Release in three phases, each with training, adoption governance and readiness checks.</li>
+            <li>Gate AI releases on security, privacy and output quality, using Snyk, SonarQube and Sonatype Firewall.</li>
+            <li>Add LiteLLM and OpenCode, and an in-house agent harness, for multi-model access and cost-aware routing.</li>
+          </ol>
+        </div>
+        <div><p class="cs-h">Outcomes</p>
+          <div class="mchips">
+            <span class="mchip">95% adoption<span class="tag r">Realised</span></span>
+            <span class="mchip">+25% PR throughput<span class="tag r">Realised</span></span>
+            <span class="mchip">~6 hrs saved / dev / week (survey)<span class="tag r">Realised</span></span>
+            <span class="mchip">−40% reporting time<span class="tag r">Realised</span></span>
+            <span class="mchip">−30% model cost<span class="tag g">Target</span></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="cs reveal" aria-label="Case study 2: Demand-led replenishment for store colleagues">
+      <div class="cs-head">
+        <span class="cs-no">CASE STUDY 02 · RETAIL TRANSFORMATION</span>
+        <h3 class="cs-title">Demand-led replenishment for store colleagues</h3>
+        <p class="cs-sub">Stores needed better shelf availability and colleagues needed guidance in the moment, not after the fact.</p>
+      </div>
+      <div class="cs-col">
+        <div><p class="cs-h">Key decisions</p>
+          <ol>
+            <li>Run four replenishment capabilities on one demand-led approach.</li>
+            <li>Move through readiness gates from trial to MVP to rollout.</li>
+            <li>Bring device and trial funding forward by a year, with senior approval.</li>
+          </ol>
+        </div>
+        <div><p class="cs-h">Outcomes</p>
+          <div class="mchips">
+            <span class="mchip">+10% colleague productivity<span class="tag t">Trial</span></span>
+            <span class="mchip">+25% colleague availability<span class="tag t">Trial</span></span>
+            <span class="mchip">−50% inventory waste<span class="tag g">Target</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="cs-col">
+        <div><p class="cs-h">Context</p><p>Use AI-driven inventory management and dynamic replenishment to raise shelf availability and free colleague time for operational work.</p></div>
+        <div><p class="cs-h">My accountability</p><p>Roadmap, dependencies, risks, capacity plan, financials and benefits tracking for a cross-functional team of about 25 across Technology, Product, UX, Infrastructure, Data Science and Store Operations.</p></div>
+        <div><p class="cs-h">Execution</p><p>Integrated wearable hardware with software over Wi-Fi, BLE, REST APIs, cloud services and MDM, then ran store trials and an MVP before rollout.</p></div>
+      </div>
+    </article>
+
+    <article class="cs reveal" aria-label="Case study 3: Keeping developer tooling fast, safe and available">
+      <div class="cs-head">
+        <span class="cs-no">CASE STUDY 03 · PLATFORM ENGINEERING</span>
+        <h3 class="cs-title">Keeping developer tooling fast, safe and available</h3>
+        <p class="cs-sub">Developer platforms had to stay reliable and compliant while costing less to run.</p>
+      </div>
+      <div class="cs-col">
+        <div><p class="cs-h">Context</p><p>Keep SDLC tooling at 99.9% availability, meet licence and security compliance, and cut the effort spent running the tools.</p></div>
+        <div><p class="cs-h">My accountability</p><p>Product roadmap, backlog, sprint delivery, capacity plan and vendor management for a DevOps team of about 10.</p></div>
+        <div><p class="cs-h">Execution</p><p>Moved about 500 pipelines to dynamic runners, and put real-time scanning on 16K+ repositories to flag malicious npm dependencies and components needing licence approval.</p></div>
+      </div>
+      <div class="cs-col">
+        <div><p class="cs-h">Key decisions</p>
+          <ol>
+            <li>Validate each Tier-0 and Tier-1 platform with Enterprise Architecture under production load before cutover to OpenShift.</li>
+            <li>Replace static CI runners with auto-scaling ones through an MVP, infrastructure work and Alpha and Beta trials.</li>
+            <li>Take SBOM and licence scanning from proof of concept to MVP.</li>
+          </ol>
+        </div>
+        <div><p class="cs-h">Outcomes</p>
+          <div class="mchips">
+            <span class="mchip">Job wait 4 hrs → 1 hr<span class="tag r">Realised</span></span>
+            <span class="mchip">−25% operational overhead<span class="tag r">Realised</span></span>
+            <span class="mchip">Fewer security incidents<span class="tag r">Realised</span></span>
+            <span class="mchip">99.9% availability held<span class="tag r">Realised</span></span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <div class="shead reveal" style="margin-top:clamp(48px,6vw,80px);margin-bottom:28px">
+      <span class="snum">·</span>
+      <div>
+        <p class="kick">Written product case studies</p>
+        <h2 style="font-size:clamp(24px,2.6vw,34px)">Four product exercises</h2>
+      </div>
+    </div>
+    <div class="wgrid">
+      <div class="witem reveal"><p class="wn">01</p><h4>GenAI developer tooling</h4><p>Evaluating an AI coding assistant for an engineering organisation.</p></div>
+      <div class="witem reveal"><p class="wn">02</p><h4>Postman to Bruno migration</h4><p>Moving API tooling to an open, Git-friendly client.</p></div>
+      <div class="witem reveal"><p class="wn">03</p><h4>Container licence management</h4><p>Software composition analysis and licence control with Revenera SCA.</p></div>
+      <div class="witem reveal"><p class="wn">04</p><h4>AI pull-request review agent</h4><p>Defining how to evaluate a review agent before release.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 DECISIONS ============ -->
+<section class="sec alt" id="decisions" aria-labelledby="dec-h">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="snum">04</span>
+      <div>
+        <p class="kick">Technology decisions</p>
+        <h2 id="dec-h">Choices I helped make — and what each achieved</h2>
+        <p class="lede">Six decisions made with engineering and architecture teams. Each one names the need, the approach, and the result it produced.</p>
+      </div>
+    </div>
+
+    <div class="dgrid">
+      <article class="ditem reveal">
+        <h3>Multi-model orchestration and routing</h3>
+        <dl class="dl">
+          <div class="dr"><dt>Need</dt><dd>Reliable access to several AI models, with cloud spend under control.</dd></div>
+          <div class="dr"><dt>Approach</dt><dd>LiteLLM and OpenCode, plus an in-house agent harness built for the engineering environment, routing each request automatically.</dd></div>
+          <div class="dr"><dt>Result</dt><dd>Models stay available and reliable, and routing is designed to bring Azure cost down by about 30% (target).</dd></div>
+        </dl>
+      </article>
+      <article class="ditem reveal">
+        <h3>Enterprise RAG and knowledge retrieval</h3>
+        <dl class="dl">
+          <div class="dr"><dt>Need</dt><dd>Answers from company knowledge, not from a model guessing.</dd></div>
+          <div class="dr"><dt>Approach</dt><dd>DevBot on Azure Cognitive Services, using retrieval-augmented generation over a vector database.</dd></div>
+          <div class="dr"><dt>Result</dt><dd>An internal chatbot grounded in enterprise knowledge, taken from concept to deployment.</dd></div>
+        </dl>
+      </article>
+      <article class="ditem reveal">
+        <h3>AI coding assistant security controls</h3>
+        <dl class="dl">
+          <div class="dr"><dt>Need</dt><dd>Use AI in the codebase without exposing code or lowering quality.</dd></div>
+          <div class="dr"><dt>Approach</dt><dd>On-prem hosting, with Snyk, SonarQube and Sonatype Firewall gates on every AI release.</dd></div>
+          <div class="dr"><dt>Result</dt><dd>Rollout in three gated phases to 95% adoption.</dd></div>
+        </dl>
+      </article>
+      <article class="ditem reveal">
+        <h3>Dynamic CI runner architecture</h3>
+        <dl class="dl">
+          <div class="dr"><dt>Need</dt><dd>Pipelines were waiting hours for static runners.</dd></div>
+          <div class="dr"><dt>Approach</dt><dd>Auto-scaling runners on Red Hat OpenShift, proven in MVP, infrastructure work and Alpha and Beta trials before about 500 pipelines moved.</dd></div>
+          <div class="dr"><dt>Result</dt><dd>Average job wait fell from 4 hours to 1, with fewer security incidents and less patching.</dd></div>
+        </dl>
+      </article>
+      <article class="ditem reveal">
+        <h3>Software supply-chain governance</h3>
+        <dl class="dl">
+          <div class="dr"><dt>Need</dt><dd>Know what is in the code and block risky components early.</dd></div>
+          <div class="dr"><dt>Approach</dt><dd>SBOM and software composition analysis with Flexera and Snyk, plus real-time scanning for malicious npm dependencies and licence approvals.</dd></div>
+          <div class="dr"><dt>Result</dt><dd>Taken from proof of concept to MVP across 16K+ repositories.</dd></div>
+        </dl>
+      </article>
+      <article class="ditem reveal">
+        <h3>Hardware and software integration for retail</h3>
+        <dl class="dl">
+          <div class="dr"><dt>Need</dt><dd>Real-time replenishment guidance on a device in a colleague's hand.</dd></div>
+          <div class="dr"><dt>Approach</dt><dd>Wi-Fi, BLE, REST APIs, cloud services and MDM, released through trial, MVP and rollout gates.</dd></div>
+          <div class="dr"><dt>Result</dt><dd>Trial results of 10% more colleague productivity and 25% more availability for operational tasks (trial).</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 LEADERSHIP ============ -->
+<section class="sec" id="leadership" aria-labelledby="lead-h">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="snum">05</span>
+      <div>
+        <p class="kick">Leadership and governance</p>
+        <h2 id="lead-h">How I lead and govern</h2>
+        <p class="lede">Teams, executives, money and risk. This is the part of the job that sits around the delivery plan.</p>
+      </div>
+    </div>
+
+    <div class="lgrid">
+      <div class="lgroup reveal">
+        <h3>Teams and organisational change</h3>
+        <ul>
+          <li>I lead teams of about 10 to 25 people.</li>
+          <li>I coach engineers and product owners through objectives and capability plans.</li>
+          <li>I turned developer experience study findings into a prioritised backlog.</li>
+          <li>I build adoption through training and governance at every rollout phase.</li>
+        </ul>
+      </div>
+      <div class="lgroup reveal">
+        <h3>Executive stakeholders</h3>
+        <ul>
+          <li>I run steering committees and programme boards with C-suite stakeholders.</li>
+          <li>I report OKRs and programme health to executives.</li>
+          <li>I align Finance, Legal, Security, Sales and Product on one plan.</li>
+          <li>I secured senior approval to bring retail funding forward by a year.</li>
+        </ul>
+      </div>
+      <div class="lgroup reveal">
+        <h3>Financial and commercial ownership</h3>
+        <ul>
+          <li>I own portfolio budgets and align CAPEX and OPEX with Finance.</li>
+          <li>I build business cases and track benefits.</li>
+          <li>I run RFI and RFP processes and negotiate with vendors and procurement.</li>
+          <li>I forecast and allocate capacity against value, readiness, risk and dependencies.</li>
+        </ul>
+      </div>
+      <div class="lgroup reveal">
+        <h3>Risk, quality and responsible AI</h3>
+        <ul>
+          <li>I manage RAID and set release readiness gates.</li>
+          <li>I set evaluation criteria for AI output quality, security and privacy.</li>
+          <li>I run software supply-chain and licence compliance.</li>
+          <li>I have led GDPR remediation across 150+ solutions.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 CAREER ============ -->
+<section class="sec alt" id="career" aria-labelledby="career-h">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="snum">06</span>
+      <div>
+        <p class="kick">Roles, skills and credentials</p>
+        <h2 id="career-h">The road so far</h2>
+        <p class="lede">Six employers, 2007 to now — from consultant to senior TPM running enterprise AI programmes. Bar length is time in role; the dashed line is today.</p>
+      </div>
+    </div>
+
+    <div class="tl reveal">
+      <div class="tl-track" id="tl-track">
+        <div class="tl-today" id="tl-today"><span>Today</span></div>
+        <div class="tl-row"><span class="tl-org">Tesco Technology</span><span class="tl-lane"><span class="tl-bar" data-s="2024.58" data-e="2026.92" style="--c:var(--coral)" tabindex="0" aria-label="Tesco Technology, August 2024 to present, 2.3 years and counting"></span><span class="tl-val">2.3 yrs and counting</span></span></div>
+        <div class="tl-row"><span class="tl-org">Wolters Kluwer</span><span class="tl-lane"><span class="tl-bar" data-s="2021.33" data-e="2024.17" style="--c:var(--amber)" tabindex="0" aria-label="Wolters Kluwer, May 2021 to March 2024, 2.8 years"></span><span class="tl-val">2.8 yrs</span></span></div>
+        <div class="tl-row"><span class="tl-org">TietoEVRY</span><span class="tl-lane"><span class="tl-bar" data-s="2015.33" data-e="2021.33" style="--c:var(--sand)" tabindex="0" aria-label="TietoEVRY, May 2015 to May 2021, 6 years"></span><span class="tl-val">6.0 yrs</span></span></div>
+        <div class="tl-row"><span class="tl-org">Sears Holdings India</span><span class="tl-lane"><span class="tl-bar" data-s="2012.58" data-e="2015.25" style="--c:var(--clay)" tabindex="0" aria-label="Sears Holdings India, August 2012 to April 2015, 2.7 years"></span><span class="tl-val">2.7 yrs</span></span></div>
+        <div class="tl-row"><span class="tl-org">Amdocs</span><span class="tl-lane"><span class="tl-bar" data-s="2009.75" data-e="2012.58" style="--c:var(--stone)" tabindex="0" aria-label="Amdocs, October 2009 to August 2012, 2.8 years"></span><span class="tl-val">2.8 yrs</span></span></div>
+        <div class="tl-row"><span class="tl-org">Jones Lang LaSalle</span><span class="tl-lane"><span class="tl-bar" data-s="2007.58" data-e="2009.67" style="--c:#7d7462" tabindex="0" aria-label="Jones Lang LaSalle, August 2007 to September 2009, 2.1 years"></span><span class="tl-val">2.1 yrs</span></span></div>
+      </div>
+      <div class="tl-axis" aria-hidden="true">
+        <span></span>
+        <div class="tl-ticks" id="tl-ticks">
+          <span style="left:0%">2007</span><span style="left:20%">2011</span><span style="left:40%">2015</span><span style="left:60%">2019</span><span style="left:80%">2023</span><span style="left:100%">2027</span>
+        </div>
+      </div>
+      <div class="toggle-row">
+        <button class="tgl" data-toggle="tl-table" aria-expanded="false" aria-controls="tl-table">View as table</button>
+      </div>
+      <table class="data-table" id="tl-table" hidden>
+        <caption>Career timeline</caption>
+        <thead><tr><th>Employer</th><th>Role</th><th>Period</th></tr></thead>
+        <tbody>
+          <tr><td>Tesco Technology</td><td>Senior TPM, AI and Retail Transformation</td><td>Aug 2024 to present</td></tr>
+          <tr><td>Wolters Kluwer</td><td>TPM, Data Science and AI</td><td>May 2021 to Mar 2024</td></tr>
+          <tr><td>TietoEVRY</td><td>Project and Program Manager, PMO</td><td>May 2015 to May 2021</td></tr>
+          <tr><td>Sears Holdings India</td><td>Digital Project Manager</td><td>Aug 2012 to Apr 2015</td></tr>
+          <tr><td>Amdocs</td><td>PMO</td><td>Oct 2009 to Aug 2012</td></tr>
+          <tr><td>Jones Lang LaSalle</td><td>Consultant</td><td>Aug 2007 to Sep 2009</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="roles">
+      <div class="role-row reveal">
+        <p class="role-when">Aug 2024 — present</p>
+        <div><h4>Tesco Technology <span>· Senior TPM, AI and Retail Transformation</span></h4>
+        <p>Three programmes: AI for SDLC, AI-powered retail transformation, and platform and retail engineering. I own OKRs, roadmaps, capacity, financials and executive reporting.</p></div>
+      </div>
+      <div class="role-row reveal">
+        <p class="role-when">May 2021 — Mar 2024</p>
+        <div><h4>Wolters Kluwer <span>· TPM, Data Science and AI</span></h4>
+        <p>LLM products, a RAG chatbot, data platforms and secure SDLC.</p></div>
+      </div>
+      <div class="role-row reveal">
+        <p class="role-when">May 2015 — May 2021</p>
+        <div><h4>TietoEVRY <span>· Project and Program Manager, PMO</span></h4>
+        <p>ERP portfolio, workflow automation, operational resilience and GDPR.</p></div>
+      </div>
+      <div class="role-row reveal">
+        <p class="role-when">2007 — 2015</p>
+        <div><h4>Earlier roles <span>· Sears Holdings India (digital project manager) · Amdocs (PMO) · Jones Lang LaSalle (consultant)</span></h4>
+        <p>Before IT, I was a chef.</p></div>
+      </div>
+    </div>
+
+    <div class="duo">
+      <div class="dlist reveal">
+        <h3>Depth by discipline</h3>
+        <div class="drow"><span class="dk">Agile and Jira</span><span class="dv">15+ yrs</span></div>
+        <div class="drow"><span class="dk">Software delivery</span><span class="dv">15+ yrs</span></div>
+        <div class="drow"><span class="dk">Programme management</span><span class="dv">10+ yrs</span></div>
+        <div class="drow"><span class="dk">SaaS</span><span class="dv">10+ yrs</span></div>
+        <div class="drow"><span class="dk">AI/ML and GenAI</span><span class="dv">5+ yrs</span></div>
+      </div>
+      <div class="dlist reveal">
+        <h3>Programme scale</h3>
+        <div class="drow"><span class="dk">AI for SDLC team</span><span class="dv">~15</span></div>
+        <div class="drow"><span class="dk">Retail team</span><span class="dv">~25</span></div>
+        <div class="drow"><span class="dk">Platform team</span><span class="dv">~10</span></div>
+        <div class="drow"><span class="dk">Programmes in parallel</span><span class="dv">3</span></div>
+      </div>
+    </div>
+
+    <div class="skills reveal">
+      <div><h3>Strategic</h3><p>Portfolio management, roadmaps and OKRs, benefits realisation, financial and commercial governance, vendor negotiation, executive communication.</p></div>
+      <div><h3>Technical</h3><p>AI and GenAI, RAG architectures, multi-model orchestration, cloud (Azure, OpenShift), CI/CD, SBOM and supply-chain security.</p></div>
+      <div><h3>Delivery</h3><p>Agile, SAFe and Scrum, RAID, capacity planning, release readiness gates, responsible AI evaluation, GDPR, steering committees.</p></div>
+    </div>
+    <p class="reveal" style="color:var(--muted);font-size:14.5px;margin-top:28px;max-width:70ch">Tools: Jira, Azure DevOps, Confluence, Miro, Power BI, GitHub, GitLab, Snyk, SonarQube, Nexus, Tabnine, GitHub Copilot, M365 Copilot, LiteLLM.</p>
+
+    <div class="creds reveal" aria-label="Credentials">
+      <span class="chip">IPMA CPM</span>
+      <span class="chip">SAFe PoPM 6.0</span>
+      <span class="chip">CSPO</span>
+      <span class="chip">CSM</span>
+      <span class="chip">ITIL v4</span>
+      <span class="chip">MBA, NMIMS Mumbai</span>
+      <span class="chip">BBA Retail, SMU Pune</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 PEOPLE + CONTACT ============ -->
+<section class="sec" id="people" aria-labelledby="people-h" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="shead reveal">
+      <span class="snum">07</span>
+      <div>
+        <p class="kick">Beyond the programme plan</p>
+        <h2 id="people-h">People and food</h2>
+        <p class="lede">Two things I do because I like people and good food.</p>
+      </div>
+    </div>
+
+    <div class="people">
+      <div class="person reveal">
+        <svg class="pico" viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M6 9a4 4 0 014-4h18a4 4 0 014 4v12a4 4 0 01-4 4H17l-7 7v-7a4 4 0 01-4-4V9z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="14" cy="15" r="1.6" fill="currentColor"/><circle cx="20" cy="15" r="1.6" fill="currentColor"/><circle cx="26" cy="15" r="1.6" fill="currentColor"/></svg>
+        <h3>Life and career coaching</h3>
+        <p>I enjoy helping people work out what they want next and how to get there: telling their career story, preparing for interviews, making a transition, and making decisions they can stand behind. I have been on both sides of a job search, which makes me practical about it.</p>
+        <a class="more" href="https://tarun05k08.github.io/coaching.html">More about coaching
+          <svg width="12" height="12" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <div class="person reveal">
+        <svg class="pico" viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M8 16a2 2 0 002 2h18a2 2 0 002-2V9H8v7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 9c0-2.8 5-5 11-5s11 2.2 11 5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M19 18v4a5 5 0 005 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3>Chef before IT, still cooking</h3>
+        <p>I was a chef before I moved into technology, and I still cook for the love of it. A kitchen taught me what delivery work asks for every day: prepare everything before service, work as one team under a hard deadline, and fix problems without stopping the line. Changing careers also taught me to learn fast and back myself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact-sec" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="shead reveal" style="margin-bottom:0">
+      <span class="snum">08</span>
+      <div>
+        <p class="kick">Contact</p>
+        <h2 id="contact-h">Let's talk</h2>
+        <p class="lede">Open to conversations about programme leadership, enterprise AI delivery and coaching. Write to me and I will send my CV.</p>
+      </div>
+    </div>
+
+    <div class="biglinks reveal">
+      <a class="biglink" href="mailto:tarun.karmakar04@gmail.com"><span>Email<small>tarun.karmakar04@gmail.com</small></span><span class="arw" aria-hidden="true">↗</span></a>
+      <a class="biglink" href="https://www.linkedin.com/in/tarun-karmakar" target="_blank" rel="noopener noreferrer"><span>LinkedIn<small>linkedin.com/in/tarun-karmakar</small></span><span class="arw" aria-hidden="true">↗</span></a>
+      <a class="biglink" href="https://github.com/tarun05k08" target="_blank" rel="noopener noreferrer"><span>GitHub<small>github.com/tarun05k08</small></span><span class="arw" aria-hidden="true">↗</span></a>
+    </div>
+
+    <footer class="foot">
+      <span>Tarun Karmakar</span>
+      <span>All figures come from my own delivery record</span>
+      <a href="#top">Top ↑</a>
+    </footer>
+  </div>
+</section>
+</main>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
