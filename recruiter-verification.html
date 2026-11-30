@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Request CV access and learn how recruiter requests are reviewed.">
+<meta name="gate-api-url" content="">
+<title>Recruiter CV request | Tarun Karmakar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./case-studies/case-studies.css">
+<script src="./src/recruiter-gate.js" defer></script>
+</head>
+<body>
+<nav class="topbar" aria-label="Recruiter verification navigation">
+  <a class="back" href="./index.html#cases">← Portfolio</a>
+  <a class="download" href="https://www.linkedin.com/in/tarun-karmakar" target="_blank" rel="noopener noreferrer">Verify my profile</a>
+</nav>
+<main class="wrap">
+  <header class="intro">
+    <p class="eyebrow">Recruiter CV access</p>
+    <h1>Request my CV</h1>
+    <p class="lede">I review requests before sharing the PDF. You’ll confirm access to your work-email mailbox, then I’ll review the role and company details and send a time-limited download if approved.</p>
+  </header>
+  <section class="outcomes" aria-labelledby="verification-h">
+    <h2 id="verification-h">What this check does—and doesn’t—prove</h2>
+    <p>Email verification confirms that you can receive mail at the address provided; it does not prove that you are a recruiter or represent the company listed. I review each request manually and may verify independently using the organisation’s official channels. Never send identity documents, financial details, passwords or payment.</p>
+    <p>Request details are stored in Cloudflare D1 and scheduled for deletion there within 30 days. A short-lived keyed IP hash is used for rate limiting and deleted within a day. Resend sends verification and access emails and processes the destination email address and message links; email copies may remain under the email providers’ retention policies. Approval is not automatic.</p>
+  </section>
+  <p class="form-status" id="form-status" role="status" aria-live="polite">Checking secure request service…</p>
+  <form class="request-form" id="request-form" hidden>
+    <label for="full-name">Full name
+      <input id="full-name" name="name" autocomplete="name" maxlength="120" required>
+    </label>
+    <label for="work-email">Work email
+      <input id="work-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+    </label>
+    <label for="company">Company or recruitment agency
+      <input id="company" name="company" autocomplete="organization" maxlength="160" required>
+    </label>
+    <label for="linkedin">Your LinkedIn profile
+      <input id="linkedin" name="linkedin" type="url" autocomplete="url" inputmode="url" maxlength="500" placeholder="https://www.linkedin.com/in/…" required>
+    </label>
+    <label for="job-url">Job description or company careers page
+      <input id="job-url" name="jobUrl" type="url" inputmode="url" maxlength="1000" placeholder="https://…" required>
+    </label>
+    <label class="consent" for="consent">
+      <input id="consent" name="consent" type="checkbox" required>
+      I agree that these details may be used to review this CV request, with request details deleted from the request database within 30 days.
+    </label>
+    <button type="submit">Email me a verification code</button>
+  </form>
+  <form class="request-form" id="code-form" hidden>
+    <label for="verification-code">Six-digit email code
+      <input id="verification-code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required>
+    </label>
+    <button type="submit">Verify email and submit request</button>
+  </form>
+  <p class="footer">Questions? Contact <a href="mailto:tarun.karmakar04@gmail.com">tarun.karmakar04@gmail.com</a>. <a href="./index.html">Return to portfolio</a>.</p>
+</main>
+</body>
+</html>

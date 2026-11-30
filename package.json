@@ -1,0 +1,14 @@
+{
+  "name": "tarun-portfolio-cv-gate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:worker": "wrangler dev",
+    "deploy:worker": "wrangler deploy",
+    "db:migrate:remote": "wrangler d1 migrations apply tarun-recruiter-cv-gate --remote",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

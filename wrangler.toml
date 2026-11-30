@@ -1,0 +1,21 @@
+name = "tarun-recruiter-cv-gate"
+main = "worker/index.js"
+compatibility_date = "2026-11-30"
+
+[vars]
+SITE_ORIGIN = "https://tarun05k08.github.io"
+SITE_URL = "https://tarun05k08.github.io/portfolio-site"
+WORKER_URL = "https://tarun-recruiter-cv-gate.YOUR_SUBDOMAIN.workers.dev"
+EMAIL_FROM = "Tarun Karmakar <cv@YOUR_VERIFIED_DOMAIN>"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tarun-recruiter-cv-gate"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "CV_BUCKET"
+bucket_name = "tarun-private-cv"
+
+[triggers]
+crons = ["0 * * * *"]

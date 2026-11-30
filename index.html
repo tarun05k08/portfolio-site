@@ -82,6 +82,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .status i{width:8px;height:8px;border-radius:50%;background:var(--coral);animation:pulse 2.4s infinite}
 .status b{color:var(--muted);font-weight:500}
 .hero h1{font:700 clamp(56px,8.2vw,116px)/0.95 var(--sans);letter-spacing:-.03em;text-wrap:balance}
+.hero-name{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px)}
+.hero-name h1{flex:1}
+.hero-portrait{width:clamp(88px,10vw,128px);height:auto;aspect-ratio:1;object-fit:cover;border:2px solid var(--line-2);border-radius:50%;flex:none}
 .hero .role{font:500 clamp(19px,2vw,25px)/1.35 var(--sans);color:var(--cream);margin-top:22px;max-width:22em}
 .hero .now{font:500 14px var(--mono);color:var(--coral);margin-top:14px;letter-spacing:.02em}
 .hero .intro{color:var(--muted);margin-top:20px;max-width:56ch}
@@ -242,6 +245,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .witem .wn{font:500 13px var(--mono);color:var(--coral);letter-spacing:.1em}
 .witem h4{font:600 17px/1.3 var(--sans);margin-top:10px;letter-spacing:-.01em}
 .witem p{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.55}
+.witem .case-link{display:inline-flex;align-items:center;gap:7px;margin-top:14px;color:var(--coral);font:500 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.witem .case-link:hover{color:var(--coral-deep)}
 
 /* ---------- decisions ---------- */
 .dgrid{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(28px,5vw,72px)}
@@ -332,6 +337,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 }
 @media (max-width:640px){
   body{font-size:16px}
+  .hero-name{align-items:flex-start;flex-direction:column;gap:0}
+  .hero-portrait{width:94px;margin-bottom:20px}
   .nav .avail{display:none}
   .nav a.nlink{padding:11px 10px}
   .nav .brand{padding:8px 12px 8px 10px;font-size:12.5px}
@@ -376,7 +383,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 <section class="hero wrap" id="top" aria-label="Introduction">
   <div>
     <p class="status reveal"><i aria-hidden="true"></i>Bengaluru, India <b>· Open to conversations</b></p>
-    <h1 class="reveal">Tarun<br>Karmakar</h1>
+    <div class="hero-name reveal">
+      <img class="hero-portrait" src="./assets/tarun-karmakar.jpg" alt="Portrait of Tarun Karmakar" width="480" height="480" fetchpriority="high">
+      <h1>Tarun<br>Karmakar</h1>
+    </div>
     <p class="role reveal">Senior Technical Program Manager, Enterprise AI and Product Delivery</p>
     <p class="now reveal">Right now: bringing agentic tooling to developers</p>
     <p class="intro reveal">I run large, interdependent programmes from discovery to release and hypercare, and I stay with them until the benefit shows up in the numbers. Recently that has meant bringing GenAI and agentic tooling into a large engineering organisation, and AI-driven replenishment into retail stores.</p>
@@ -392,6 +402,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <a class="btn ghost" href="mailto:tarun.karmakar04@gmail.com">Get in touch
         <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 12L12 2M12 2H4M12 2v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="btn ghost" href="./recruiter-verification.html">Download CV (PDF)
+        <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 1.5v7m0 0 2.5-2.5M7 8.5 4.5 6M2 10.5v2h10v-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </div>
   <aside class="proof reveal" aria-label="Headline results">
@@ -560,7 +572,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         <div class="mchips">
           <span class="mchip">95% adoption<span class="tag r">Realised</span></span>
           <span class="mchip">+25% PR throughput<span class="tag r">Realised</span></span>
-          <span class="mchip">~6 hrs saved / dev / week<span class="tag r">Realised</span></span>
+          <span class="mchip">35% code automation factor<span class="tag r">Realised</span></span>
+          <span class="mchip">~6 hrs saved / dev / week (quarterly survey)<span class="tag r">Realised</span></span>
           <span class="mchip">−40% reporting time<span class="tag r">Realised</span></span>
           <span class="mchip">−30% model cost<span class="tag g">Target</span></span>
         </div>
@@ -685,7 +698,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
           <div class="mchips">
             <span class="mchip">95% adoption<span class="tag r">Realised</span></span>
             <span class="mchip">+25% PR throughput<span class="tag r">Realised</span></span>
-            <span class="mchip">~6 hrs saved / dev / week (survey)<span class="tag r">Realised</span></span>
+            <span class="mchip">35% code automation factor<span class="tag r">Realised</span></span>
+            <span class="mchip">~6 hrs saved / dev / week (quarterly survey)<span class="tag r">Realised</span></span>
             <span class="mchip">−40% reporting time<span class="tag r">Realised</span></span>
             <span class="mchip">−30% model cost<span class="tag g">Target</span></span>
           </div>
@@ -756,14 +770,30 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <span class="snum">·</span>
       <div>
         <p class="kick">Written product case studies</p>
-        <h2 style="font-size:clamp(24px,2.6vw,34px)">Four product exercises</h2>
+        <h2 style="font-size:clamp(24px,2.6vw,34px)">Four case studies in depth</h2>
       </div>
     </div>
     <div class="wgrid">
-      <div class="witem reveal"><p class="wn">01</p><h4>GenAI developer tooling</h4><p>Evaluating an AI coding assistant for an engineering organisation.</p></div>
-      <div class="witem reveal"><p class="wn">02</p><h4>Postman to Bruno migration</h4><p>Moving API tooling to an open, Git-friendly client.</p></div>
-      <div class="witem reveal"><p class="wn">03</p><h4>Container licence management</h4><p>Software composition analysis and licence control with Revenera SCA.</p></div>
-      <div class="witem reveal"><p class="wn">04</p><h4>AI pull-request review agent</h4><p>Defining how to evaluate a review agent before release.</p></div>
+      <article class="witem reveal">
+        <p class="wn">01</p><h4>GenAI developer tooling</h4>
+        <p>Scaled governed coding assistance to 3,500+ developers, then evolved the platform using adoption and productivity evidence.</p>
+        <a class="case-link" href="./case-studies/genai-developer-tooling.html">Read full case study <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="witem reveal">
+        <p class="wn">02</p><h4>Postman-to-Bruno migration</h4>
+        <p>Replaced a repeatedly flagged API client with a self-hosted alternative; onboarded 2,000 users and migrated 1,200 collections.</p>
+        <a class="case-link" href="./case-studies/postman-to-bruno.html">Read full case study <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="witem reveal">
+        <p class="wn">03</p><h4>Container licence management</h4>
+        <p>Evaluated SCA/SBOM options, ran a Revenera proof of value, and took automated scanning to MVP across 16,000+ repositories.</p>
+        <a class="case-link" href="./case-studies/container-licence-management.html">Read full case study <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="witem reveal">
+        <p class="wn">04</p><h4>AI PR Review Agent evaluation</h4>
+        <p>Compared five review agents in a three-month, 40-team pilot and selected an option based on stability and licence fit.</p>
+        <a class="case-link" href="./case-studies/ai-pr-review-agent.html">Read full case study <span aria-hidden="true">↗</span></a>
+      </article>
     </div>
   </div>
 </section>
